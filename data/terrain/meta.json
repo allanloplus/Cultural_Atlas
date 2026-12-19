@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-19",
  "tiles": "data/terrain/{z}/{x}/{y}.png",
  "encoding": "terrarium",
  "tileSize": 256,
